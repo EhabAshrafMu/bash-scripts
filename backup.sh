@@ -31,3 +31,4 @@ fi
 
 cp "$source_file" "$backup_dir/syslog.bak"
 echo "Backup of $source_file completed successfully to $backup_dir"
+
